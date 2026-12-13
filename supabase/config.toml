@@ -1,0 +1,14 @@
+# Minimal Supabase CLI config. Run `supabase init` if you need the full template.
+project_id = "xl-properties-crm"
+
+[api]
+schemas = ["public"]
+
+[auth]
+site_url = "http://localhost:3000"
+enable_signup = false   # staff accounts are invited by the admin only
+
+[functions.meta-leadgen-webhook]
+# Meta calls this endpoint without a Supabase JWT; authenticity is checked
+# with the X-Hub-Signature-256 HMAC instead.
+verify_jwt = false

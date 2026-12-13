@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+*.log
+.DS_Store
+supabase/.temp/
+supabase/.branches/
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins*
+web/tsconfig.tsbuildinfo
+web/next-env.d.ts
