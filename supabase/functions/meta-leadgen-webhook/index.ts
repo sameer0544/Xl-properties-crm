@@ -117,7 +117,7 @@ async function handleRetry(req: Request) {
   if (!token) return json({ error: "unauthorized" }, 401);
 
   // Use the caller's JWT so is_admin() evaluates against them.
-  const asCaller = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_ANON_KEY")!, {
+  const asCaller = createClient(Deno.env.get("SUPABASE_URL")!, (Deno.env.get("SUPABASE_ANON_KEY") ?? Deno.env.get("SUPABASE_PUBLISHABLE_KEY"))!, {
     global: { headers: { Authorization: `Bearer ${token}` } },
     auth: { persistSession: false },
   });

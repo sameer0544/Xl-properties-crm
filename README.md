@@ -33,7 +33,7 @@ See **[docs/SETUP.md](docs/SETUP.md)** for the full walkthrough (Supabase projec
 
 ```bash
 # Database
-supabase link --project-ref <ref>
+supabase link --project-ref jswspdpqqdwyddjsdwvh
 supabase db push
 
 # Webhook
@@ -45,7 +45,7 @@ cd web && cp .env.example .env.local && npm install && npm run dev
 
 # Mobile
 cd mobile && flutter pub get
-flutter run --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_ANON_KEY=...
+flutter run   # Supabase URL and publishable key are preset in lib/config.dart
 
 # Database tests (no Supabase needed: runs on an in-memory Postgres)
 cd supabase/tests && npm install && npm test

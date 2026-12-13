@@ -10,9 +10,10 @@ For agents and field staff:
 
 ```bash
 flutter pub get
-flutter run \
-  --dart-define=SUPABASE_URL=https://<project-ref>.supabase.co \
-  --dart-define=SUPABASE_ANON_KEY=<anon key>
+flutter run
+# The XL Properties project URL and publishable key are preset in lib/config.dart.
+# To point at another project:
+#   flutter run --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_PUBLISHABLE_KEY=...
 ```
 
 Release builds take the same `--dart-define` flags (`flutter build apk --release ...`, `flutter build ipa ...`). Set the bundle ID / application ID (`com.xlproperties.xl_crm`) to the one you register in the stores.

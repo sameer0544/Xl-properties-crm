@@ -8,7 +8,7 @@ import 'screens/login_screen.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   if (AppConfig.isConfigured) {
-    await Supabase.initialize(url: AppConfig.supabaseUrl, anonKey: AppConfig.supabaseAnonKey);
+    await Supabase.initialize(url: AppConfig.supabaseUrl, publishableKey: AppConfig.supabasePublishableKey);
   }
   runApp(const XlCrmApp());
 }
@@ -27,7 +27,7 @@ class XlCrmApp extends StatelessWidget {
               body: Center(
                 child: Padding(
                   padding: EdgeInsets.all(24),
-                  child: Text('Missing SUPABASE_URL / SUPABASE_ANON_KEY.\n'
+                  child: Text('Missing SUPABASE_URL / SUPABASE_PUBLISHABLE_KEY.\n'
                       'Build with --dart-define (see mobile/README.md).'),
                 ),
               ),

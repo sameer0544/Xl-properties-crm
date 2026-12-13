@@ -5,7 +5,7 @@
 1. Create a project at supabase.com. Pick the region nearest the agency.
 2. Install the Supabase CLI, then from the repo root:
    ```bash
-   supabase link --project-ref <your-project-ref>
+   supabase link --project-ref jswspdpqqdwyddjsdwvh   # XL Properties project
    supabase db push            # applies supabase/migrations/*
    ```
 3. **Set the agency's time zone and work hours.** Check-in and tracking are only allowed inside these hours:
@@ -44,7 +44,7 @@ Every other account is created from the dashboard's **Team** page.
      META_GRAPH_VERSION=v21.0          # optional; set to the current Graph API version
    supabase functions deploy meta-leadgen-webhook --no-verify-jwt
    ```
-   Webhook URL: `https://<project-ref>.supabase.co/functions/v1/meta-leadgen-webhook`
+   Webhook URL: `https://jswspdpqqdwyddjsdwvh.supabase.co/functions/v1/meta-leadgen-webhook`
 
 2. **Meta app** (developers.facebook.com, type Business):
    - Add the **Webhooks** product → *Page* object → subscribe to the **`leadgen`** field with the URL above and your `META_VERIFY_TOKEN`.
@@ -69,7 +69,7 @@ npm install
 npm run dev                     # http://localhost:3000
 ```
 
-Deploy to Vercel (or any Node host) with the same environment variables. `SUPABASE_SERVICE_ROLE_KEY` is used **server-side only**: to create staff accounts and to read webhook health. Set **Authentication → URL configuration → Site URL** to the deployed URL.
+Deploy to Vercel (or any Node host) with the same environment variables. `SUPABASE_SECRET_KEY` (the `sb_secret_...` key; the legacy `SUPABASE_SERVICE_ROLE_KEY` name also works) is used **server-side only**: to create staff accounts and to read webhook health. Set **Authentication → URL configuration → Site URL** to the deployed URL.
 
 ## 4. Mobile app (Flutter)
 
