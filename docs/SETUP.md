@@ -11,7 +11,7 @@
 3. **Set the agency's time zone and work hours.** Check-in and tracking are only allowed inside these hours:
    ```sql
    update org_settings set
-     timezone   = 'Asia/Dubai',          -- IANA name, e.g. Asia/Kolkata, Asia/Dubai
+     timezone   = 'Asia/Kolkata',        -- IANA name (default: Indian Standard Time)
      work_start = '09:00',
      work_end   = '19:00',
      work_days  = '{1,2,3,4,5,6}',       -- ISO weekdays, 1 = Monday … 7 = Sunday

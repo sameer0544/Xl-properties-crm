@@ -18,7 +18,7 @@ create type public.lead_status as enum (
 create table public.org_settings (
   id                      int primary key default 1 check (id = 1),
   agency_name             text not null default 'XL Properties',
-  timezone                text not null default 'Asia/Dubai',  -- IANA name; set to the agency's real zone
+  timezone                text not null default 'Asia/Kolkata',  -- IANA name (Indian Standard Time)
   work_start              time not null default '09:00',
   work_end                time not null default '19:00',
   work_days               int[] not null default '{1,2,3,4,5,6}', -- ISO weekday: 1 = Monday … 7 = Sunday
